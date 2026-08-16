@@ -1,4 +1,5 @@
 _site/
+node_modules/
 outputs/
 work/
 design-system-state-kistler.json
