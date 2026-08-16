@@ -135,7 +135,7 @@ function renderPage(variant, key) {
   <meta name="description" content="${esc(variant.label)} – modernes Website-Konzept für die Goldschmiede Kistler in Wetzikon mit Trauringen, Verlobungsringen, Schmuck und Atelier-Service.">
   <meta name="theme-color" content="${key === "b" ? "#f5f2ed" : "#11100f"}">
   <title>${esc(variant.label)} | Goldschmiede Kistler</title>
-  <link rel="stylesheet" href="../styles/site.css">
+  <link rel="stylesheet" href="../styles/site.css?v=20260816-hero-fit">
 </head>
 <body class="${variant.className}">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>

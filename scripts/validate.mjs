@@ -26,7 +26,7 @@ for (const relative of pages) {
   const base = path.dirname(path.join(root, relative));
   for (const source of [...html.matchAll(/(?:src|href)="([^"]+)"/g)].map((match) => match[1])) {
     if (source.startsWith("http") || source.startsWith("#") || source.startsWith("mailto:") || source.startsWith("tel:")) continue;
-    await access(path.resolve(base, source.split("#")[0]));
+    await access(path.resolve(base, source.split(/[?#]/)[0]));
   }
 }
 
